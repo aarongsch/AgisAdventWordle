@@ -44,28 +44,28 @@
      dieses Tages neu.
    -------------------------------------------------------------------------- */
 const DAYS = {
-    1:  { code: "e3zclnwg", word: "BELLS", start: "...", introImage: "img/guten-morgen-sonnenschein.gif" }, // Christmas Deko
-    2:  { code: "vv5wqhmw", word: "HEART", start: "Hello", intro: "Oh? Hoho SANTA What's this? PRESENT\nIt seems to be your very own\n✨ Christmas Wordle ✨\n\nMerry Christmas Ági and enjoy! CHRISTMASTREE" },
-    3:  { code: "nph27ccs", word: "SNOWY", start: "Guten Morgen Sonnenschein! SUN" },
-    4:  { code: "xk9zr8yv", word: "ANGEL", start: "..." },
-    5:  { code: "80qexlj4", word: "PAINT", start: "Today I have a little something for you!\nMaybe today's word is a clue?" }, // Fenster Stift
-    6:  { code: "7g8j2b3d", word: "GIFTS", start: "..." },
-    7:  { code: "7h5qbhqx", word: "CHEER", start: "..." }, // Picture + Pins
-    8:  { code: "qj4m2p1l", word: "FEAST", start: "..." },
-    9:  { code: "kz3f8v5n", word: "FROST", start: "..." },
-    10: { code: "w66sqmcl", word: "GLOWS", start: "..." }, // Scented Candle ADD HINT
-    11: { code: "wf7t3n4s", word: "SANTA", start: "..." },
-    12: { code: "bq5v8k2m", word: "ELVES", start: "..." },
-    13: { code: "vdkkxsfs", word: "DEERS", start: "..." }, // Little Reindeer ADD HINT
-    14: { code: "dr8u5v2c", word: "MAGIC", start: "..." },
+    1:  { code: "e3zclnwg", word: "DECOR", start: "Door number 1, let's gooo!", intro:"Oh? Ho-Ho-Ho 🎅🏼 What's this? 🎁\nIt seems to be your very own ✨ Christmas Wordle ✨\n\nBehind every door awaits a new Wordle, and maybe some doors even hint at something else, you should check the box 👀\n\nMerry Christmas Ági and enjoyyy! 🎄❤️" }, // Christmas Deko
+    2:  { code: "vv5wqhmw", word: "SLEDS", start: "First Wordle in Morocco. I bet today's word would be fun there!", introImage: "img/guten-morgen-sonnenschein.gif" },
+    3:  { code: "nph27ccs", word: "SNOWY", start: "Maybe this word doesn't really fit today..." },
+    4:  { code: "xk9zr8yv", word: "ANGEL", start: "I wonder how many people solved a Wordle in the Sahra before? Maybe you're the first!" },
+    5:  { code: "80qexlj4", word: "PAINT", start: "", intro: "Today I have a little something for you!\nMaybe today's word is a clue? 🔍\nCheck the box when you get home 🎁" }, // Fenster Stift
+    6:  { code: "7g8j2b3d", word: "GIFTS", start: "Guten Morgen Sonnenschein! ☀️" },
+    7:  { code: "7h5qbhqx", word: "FRAME", start: "🕵🏻‍♀️" }, // Picture + Pins
+    8:  { code: "qj4m2p1l", word: "FEAST", start: "Number 8, my favorite 🙌🏼" },
+    9:  { code: "kz3f8v5n", word: "BELLS", start: "", intro: "I like your... 🌚" },
+    10: { code: "w66sqmcl", word: "MOVIE", start: "", intro: "Today's thingy is not in the box.\nI bet you can still guess what it is...", introImage: "img/aaron-thumbs-up.webp" }, // Movie Tickets
+    11: { code: "wf7t3n4s", word: "SANTA", start: "", introImage: "img/aaron-insane.webp" },
+    12: { code: "bq5v8k2m", word: "DEERS", start: "", intro: "Oh deer, day 12 already? Half way to Christmas 🎄🎁" }, // Little Reindeer
+    13: { code: "vdkkxsfs", word: "ELVES", start: "..." },
+    14: { code: "dr8u5v2c", word: "NAILS", start: "...", intro: "Another clue!\nWhat could be in the box today?! 👀" }, // Nailpolish
     15: { code: "xj2k9b7m", word: "TREES", start: "..." },
-    16: { code: "2jldpus6", word: "CANDY", start: "..." }, // Sweets
+    16: { code: "2jldpus6", word: "STICK", start: "...", intro: "Is there anything in the box?\nGo check after solving!" }, // Stickers
     17: { code: "yq3v8n5k", word: "SUGAR", start: "..." },
-    18: { code: "p8v3n6s4", word: "SLEDS", start: "..." },
-    19: { code: "5hkfkmq7", word: "STICK", start: "Is there anything else in the calendar?\nGo check after solving!" }, // Stickers
-    20: { code: "pm6y9k4x", word: "SWEET", start: "..." },
+    18: { code: "p8v3n6s4", word: "SWEET", start: "..." }, // Stickers
+    19: { code: "5hkfkmq7", word: "STICK", start: "..." }, 
+    20: { code: "pm6y9k4x", word: "HEART", start: "..." },
     21: { code: "h7k2v5n8", word: "FROST", start: "..." },
-    22: { code: "zyv6i1da", word: "NAILS", start: "Another clue today!\nWhat could be in the calendar today?!" }, // Nailpolish
+    22: { code: "zyv6i1da", word: "MAGIC", start: "..." },
     23: { code: "r5n8k2v3", word: "MERRY", start: "..." },
     24: { code: "6e6yanjd", word: "LOVED", start: "...", intro: "I hope you enjoyed your Christmas Wordle!" },
 };

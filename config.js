@@ -22,8 +22,10 @@
             Darf länger sein. Fehlen "intro" UND "introImage", gibt es an dem Tag
             keinen Dialog.
             Eigene Zeilenumbrüche mit \n, eine Leerzeile mit \n\n
-            (z. B. "Hallo!\nSchön, dass du da bist."). Das funktioniert nur
-            in den Dialogen, nicht in den Popup-Nachrichten oben.
+            (z. B. "Hallo!\nSchön, dass du da bist."). Das funktioniert in
+            den Dialogen und auch in allen Popup-Nachrichten oben. Im Popup ist
+            aber nur Platz für 2 Zeilen: Mit \n muss jede Hälfte in EINE Zeile
+            passen (ca. 30 Zeichen), sonst entsteht eine 3. Zeile.
    - introImage: OPTIONAL. Bild/Sticker/GIF im Begrüßungs-Dialog, über dem Text.
             Pfad zur Datei im Ordner img, z. B. "img/santa.gif".
             Der Dialog öffnet sich auch, wenn es nur ein Bild und keinen
@@ -45,10 +47,10 @@
    -------------------------------------------------------------------------- */
 const DAYS = {
     1:  { code: "e3zclnwg", word: "DECOR", start: "Door number 1, let's gooo!", intro:"Oh? Ho-Ho-Ho 🎅🏼 What's this? 🎁\nIt seems to be your very own\n✨ Christmas Wordle ✨\n\nBehind every door awaits a new Wordle, and maybe some doors even hint at something else, you should check the box 👀\n\nMerry Christmas Ági and enjoyyy! 🎄❤️" }, // Christmas Deko
-    2:  { code: "vv5wqhmw", word: "SLEDS", start: "First Wordle in Morocco. I bet today's word would be fun there!", introImage: "img/guten-morgen-sonnenschein.gif" },
+    2:  { code: "vv5wqhmw", word: "SLEDS", start: "First Wordle in Morocco.\nI bet today's word would be fun there!", introImage: "img/guten-morgen-sonnenschein.gif" },
     3:  { code: "nph27ccs", word: "SNOWY", start: "Maybe this word doesn't really fit today..." },
     4:  { code: "xk9zr8yv", word: "ANGEL", start: "I wonder how many people solved a Wordle in the Sahra before? Maybe you're the first!" },
-    5:  { code: "80qexlj4", word: "PAINT", start: "", intro: "Today I have a little something for you!\nMaybe today's word is a clue? 🔍\nCheck the box when you get home 🎁" }, // Fenster Stift
+    5:  { code: "80qexlj4", word: "PAINT", start: "Türchen Nummer 5...\nOops, my german slipped out again.", intro: "Today I have a little something for you!\nMaybe today's word is a clue? 🔍\nCheck the box when you get home 🎁" }, // Fenster Stift
     6:  { code: "7g8j2b3d", word: "GIFTS", start: "Guten Morgen Sonnenschein! ☀️" },
     7:  { code: "7h5qbhqx", word: "FRAME", start: "🕵🏻‍♀️" }, // Picture + Pins
     8:  { code: "qj4m2p1l", word: "FEAST", start: "Number 8, my favorite 🙌🏼" },
@@ -112,13 +114,13 @@ const ENCOURAGEMENTS = [
    - Maximal 2 Zeilen auf dem Handy, also ca. 60 Zeichen pro Nachricht.
    -------------------------------------------------------------------------- */
 const WIN_MESSAGES = [
-    "...1", // im 1. Versuch gelöst
-    "...2", // im 2. Versuch gelöst
-    "...3", // im 3. Versuch gelöst
-    "...4", // im 4. Versuch gelöst
-    "...5", // im 5. Versuch gelöst
-    "...6", // im 6. Versuch gelöst
-    "...7", // im Bonusversuch (7.) gelöst
+    "So you got it in 1, huh?\nHOWWWWW?!", // im 1. Versuch gelöst
+    "Only 2 guesses?\nI KNEW YOU'RE A WITCH AND NOW I HAVE PROOF!", // im 2. Versuch gelöst
+    "Okay smartypants, only 3 guesses...\nAre you some kind of genius?!", // im 3. Versuch gelöst
+    "Solid work Ági, only 4 guesses!", // im 4. Versuch gelöst
+    "I feel like you could have gotten that quicker.\nBut still pretty good!", // im 5. Versuch gelöst
+    "Pheww, close call!\nBut you got there in the end 🙌🏼", // im 6. Versuch gelöst
+    "So you got the word after all...\nBut who really wn today? (Me, I won... 🌚)", // im Bonusversuch (7.) gelöst
 ];
 
 
@@ -127,7 +129,7 @@ const WIN_MESSAGES = [
    6. Versuch beginnt (der scheinbar letzte, vom Bonusversuch weiß sie nichts).
    - Maximal 2 Zeilen auf dem Handy, also ca. 60 Zeichen.
    -------------------------------------------------------------------------- */
-const LAST_TRY_MESSAGE = "LAST CHANCE ÁGI!";
+const LAST_TRY_MESSAGE = "OH-OH, last chance Ági!";
 
 
 /* --------------------------------------------------------------------------
@@ -171,7 +173,7 @@ const LOSS_MESSAGE = "Oopsie, the word was {WORD}.";
    Spielfeld und Tastatur werden dann ausgeblendet.
    - Maximal 2 Zeilen auf dem Handy, also ca. 60 Zeichen.
    -------------------------------------------------------------------------- */
-const INVALID_LINK_MESSAGE = "Hmm, this door isn't open yet… 🎁";
+const INVALID_LINK_MESSAGE = "Hmm, something is wrong…\nI'll have my best Elves working on it asap!";
 
 
 /* --------------------------------------------------------------------------
@@ -179,7 +181,7 @@ const INVALID_LINK_MESSAGE = "Hmm, this door isn't open yet… 🎁";
    in der Wortliste (words.js) steht. Der Versuch zählt dann nicht.
    - Maximal 2 Zeilen auf dem Handy, also ca. 60 Zeichen.
    -------------------------------------------------------------------------- */
-const NOT_IN_LIST_MESSAGE = "Not a real word, Ági.";
+const NOT_IN_LIST_MESSAGE = "Come on Ági, that's not a real word.";
 
 
 /* --------------------------------------------------------------------------
@@ -230,7 +232,7 @@ const NOTIFY = {
                     Z. B. so anordnen wie im echten Kalender.
    -------------------------------------------------------------------------- */
 const CALENDAR = {
-    start: "Your Christmas Wordles so far ✨",                     // Nachricht oben im Popup
+    start: "✨ Your Christmas Wordles so far ✨",                     // Nachricht oben im Popup
     closedMessage: "Patience, Ági! This door isn't open yet 🎁",   // Beim Antippen einer geschlossenen Tür
     order: [7, 15, 2, 21, 11, 4, 18, 9, 23, 1, 13, 6, 20, 16, 3, 10, 24, 8, 12, 19, 5, 22, 14, 17], // Reihenfolge der Türen
 };

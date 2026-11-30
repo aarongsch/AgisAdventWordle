@@ -181,7 +181,7 @@ header h1 {                      /* Der Titeltext selbst */
     border-radius: 6px;          /* Rundung der Ecken. Einstellbar: 0 = eckig, 16px = sehr rund */
     font-weight: bold;           /* Fettdruck. Einstellbar: normal oder bold */
     font-size: clamp(0.75rem, 3.2vw, 0.9rem); /* Schriftgröße. Einstellbar: Minimum 0.75rem, 3.2vw = 3.2% der Breite, Maximum 0.9rem */
-    white-space: normal;         /* Text darf in mehrere Zeilen umbrechen (Höhe für 2 Zeilen über --msg-h) */
+    white-space: pre-line;       /* Text bricht automatisch um, \n im Text (config.js) erzeugt einen Zeilenumbruch */
     line-height: 1.25;           /* Zeilenhöhe = 125% der Schriftgröße. Einstellbar: 1 = eng, 1.5 = luftig */
     display: flex;               /* Flexbox zum Zentrieren des Textes */
     align-items: center;         /* Text senkrecht mittig */

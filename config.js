@@ -44,7 +44,7 @@
      dieses Tages neu.
    -------------------------------------------------------------------------- */
 const DAYS = {
-    1:  { code: "e3zclnwg", word: "DECOR", start: "Door number 1, let's gooo!", intro:"Oh? Ho-Ho-Ho 🎅🏼 What's this? 🎁\nIt seems to be your very own ✨ Christmas Wordle ✨\n\nBehind every door awaits a new Wordle, and maybe some doors even hint at something else, you should check the box 👀\n\nMerry Christmas Ági and enjoyyy! 🎄❤️" }, // Christmas Deko
+    1:  { code: "e3zclnwg", word: "DECOR", start: "Door number 1, let's gooo!", intro:"Oh? Ho-Ho-Ho 🎅🏼 What's this? 🎁\nIt seems to be your very own\n✨ Christmas Wordle ✨\n\nBehind every door awaits a new Wordle, and maybe some doors even hint at something else, you should check the box 👀\n\nMerry Christmas Ági and enjoyyy! 🎄❤️" }, // Christmas Deko
     2:  { code: "vv5wqhmw", word: "SLEDS", start: "First Wordle in Morocco. I bet today's word would be fun there!", introImage: "img/guten-morgen-sonnenschein.gif" },
     3:  { code: "nph27ccs", word: "SNOWY", start: "Maybe this word doesn't really fit today..." },
     4:  { code: "xk9zr8yv", word: "ANGEL", start: "I wonder how many people solved a Wordle in the Sahra before? Maybe you're the first!" },
@@ -57,14 +57,14 @@ const DAYS = {
     11: { code: "wf7t3n4s", word: "SANTA", start: "", introImage: "img/aaron-insane.webp" },
     12: { code: "bq5v8k2m", word: "DEERS", start: "", intro: "Oh deer, day 12 already? Half way to Christmas 🎄🎁" }, // Little Reindeer
     13: { code: "vdkkxsfs", word: "ELVES", start: "..." },
-    14: { code: "dr8u5v2c", word: "NAILS", start: "...", intro: "Another clue!\nWhat could be in the box today?! 👀" }, // Nailpolish
+    14: { code: "dr8u5v2c", word: "STICK", start: "...", intro: "Is there anything in the box?\nGo check after solving!" }, // Stickers
     15: { code: "xj2k9b7m", word: "TREES", start: "..." },
-    16: { code: "2jldpus6", word: "STICK", start: "...", intro: "Is there anything in the box?\nGo check after solving!" }, // Stickers
+    16: { code: "2jldpus6", word: "NAILS", start: "...", intro: "Another clue!\nWhat could be in the box today?! 👀" }, // Nailpolish
     17: { code: "yq3v8n5k", word: "SUGAR", start: "..." },
-    18: { code: "p8v3n6s4", word: "SWEET", start: "..." }, // Stickers
-    19: { code: "5hkfkmq7", word: "STICK", start: "..." }, 
+    18: { code: "p8v3n6s4", word: "SWEET", start: "..." }, 
+    19: { code: "5hkfkmq7", word: "SOLVE", start: "..." }, // Sudoku
     20: { code: "pm6y9k4x", word: "HEART", start: "..." },
-    21: { code: "h7k2v5n8", word: "FROST", start: "..." },
+    21: { code: "h7k2v5n8", word: "FROST", start: "..." }, 
     22: { code: "zyv6i1da", word: "MAGIC", start: "..." },
     23: { code: "r5n8k2v3", word: "MERRY", start: "..." },
     24: { code: "6e6yanjd", word: "LOVED", start: "...", intro: "I hope you enjoyed your Christmas Wordle!" },
@@ -148,7 +148,7 @@ const LAST_TRY_MESSAGE = "LAST CHANCE ÁGI!";
    -------------------------------------------------------------------------- */
 const BONUS = {
     popup:   "Oouuar nouaar, it's over! OR IS IT?!",
-    dialog:  "...",
+    dialog:  "Well, well, well. What do we have here? 🤔\nSomeone didn't get today's word...\n\nWould you like a Bonus Guess?\nIt comes at a price though...\nOnly 100 hugs (and some kisses 🌚).\n\n Sooo, will you take the deal? :)",
     button1: "Yes",
     button2: "YESSS!",
     image:   "img/aaron-insane.webp", // optional, leer lassen = kein Bild
@@ -212,7 +212,7 @@ const CONFETTI = {
               und nichts Privates in die Nachrichten schreiben.
    -------------------------------------------------------------------------- */
 const NOTIFY = {
-    enabled: false,                    // false = keine Benachrichtigungen (z. B. beim eigenen Testen)
+    enabled: true,                    // false = keine Benachrichtigungen (z. B. beim eigenen Testen)
     topic:   "agis-advent-wordle-g5zm2i3i7j",  // dein Topic aus der ntfy-App
 };
 

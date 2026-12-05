@@ -52,21 +52,21 @@ const DAYS = {
     4:  { code: "xk9zr8yv", word: "ANGEL", start: "I wonder how many people solved a Wordle in the Sahra before? Maybe you're the first!" },
     5:  { code: "80qexlj4", word: "PAINT", start: "Türchen Nummer 5...\nOops, my german slipped out again.", intro: "Today I have a little something for you!\nMaybe today's word is a clue? 🔍\nCheck the box when you get home 🎁" }, // Fenster Stift
     6:  { code: "7g8j2b3d", word: "GIFTS", start: "Guten Morgen Sonnenschein! ☀️" },
-    7:  { code: "7h5qbhqx", word: "FRAME", start: "🕵🏻‍♀️" }, // Picture + Pins
+    7:  { code: "7h5qbhqx", word: "FRAME", start: "🕵🏻‍♀️" }, // Picture
     8:  { code: "qj4m2p1l", word: "FEAST", start: "Number 8, my favorite 🙌🏼" },
     9:  { code: "kz3f8v5n", word: "BELLS", start: "", intro: "I like your... 🌚" },
     10: { code: "w66sqmcl", word: "MOVIE", start: "", intro: "Today's thingy is not in the box.\nI bet you can still guess what it is...", introImage: "img/aaron-thumbs-up.webp" }, // Movie Tickets
     11: { code: "wf7t3n4s", word: "SANTA", start: "", introImage: "img/aaron-insane.webp" },
     12: { code: "bq5v8k2m", word: "DEERS", start: "", intro: "Oh deer, day 12 already? Half way to Christmas 🎄🎁" }, // Little Reindeer
-    13: { code: "vdkkxsfs", word: "ELVES", start: "..." },
+    13: { code: "vdkkxsfs", word: "ELVES", start: "...", introImage: "img/blutti-frutti.gif" },
     14: { code: "dr8u5v2c", word: "STICK", start: "...", intro: "Is there anything in the box?\nGo check after solving!" }, // Stickers
     15: { code: "xj2k9b7m", word: "TREES", start: "..." },
     16: { code: "2jldpus6", word: "NAILS", start: "...", intro: "Another clue!\nWhat could be in the box today?! 👀" }, // Nailpolish
     17: { code: "yq3v8n5k", word: "SUGAR", start: "..." },
     18: { code: "p8v3n6s4", word: "SWEET", start: "..." }, 
-    19: { code: "5hkfkmq7", word: "SOLVE", start: "..." }, // Sudoku
+    19: { code: "5hkfkmq7", word: "SOLVE", start: "...", intro: "Riddle me this..." }, // Sudoku
     20: { code: "pm6y9k4x", word: "HEART", start: "..." },
-    21: { code: "h7k2v5n8", word: "FROST", start: "..." }, 
+    21: { code: "h7k2v5n8", word: "FROST", start: "..." },
     22: { code: "zyv6i1da", word: "MAGIC", start: "..." },
     23: { code: "r5n8k2v3", word: "MERRY", start: "..." },
     24: { code: "6e6yanjd", word: "LOVED", start: "...", intro: "I hope you enjoyed your Christmas Wordle!" },

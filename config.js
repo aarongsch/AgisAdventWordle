@@ -58,7 +58,7 @@ const DAYS = {
     10: { code: "w66sqmcl", word: "BELLS", start: "Sorry in advance 😶‍🌫️", intro: "I like your... 🌚" },
     11: { code: "wf7t3n4s", word: "SANTA", start: "🫪", introImage: "img/aaron-insane.webp" },
     12: { code: "bq5v8k2m", word: "DEERS", start: "Gooood morning Ági 🌞", intro: "Oh deer, day 12 already? Half way to Christmas 🎄🎁" }, // Little Reindeer
-    13: { code: "vdkkxsfs", word: "GIFTS", start: "..." },
+    13: { code: "vdkkxsfs", word: "GIFTS", start: "Jó reggelt :)" },
     14: { code: "dr8u5v2c", word: "STICK", start: "...", intro: "Is there anything in the box?\nGo check after solving!" }, // Stickers
     15: { code: "xj2k9b7m", word: "TREES", start: "..." },
     16: { code: "2jldpus6", word: "NAILS", start: "...", intro: "Another clue!\nWhat could be in the box today?! 👀" }, // Nailpolish

@@ -60,16 +60,16 @@ const DAYS = {
     12: { code: "bq5v8k2m", word: "DEERS", start: "Gooood morning Ági 🌞", intro: "Oh deer, day 12 already? Half way to Christmas 🎄🎁" }, // Little Reindeer
     13: { code: "vdkkxsfs", word: "GIFTS", start: "Jó reggelt :)" },
     14: { code: "dr8u5v2c", word: "STICK", start: "...", intro: "Is there anything in the box?\nGo check after solving!" }, // Stickers
-    15: { code: "xj2k9b7m", word: "TREES", start: "..." },
-    16: { code: "2jldpus6", word: "NAILS", start: "...", intro: "Another clue!\nWhat could be in the box today?! 👀" }, // Nailpolish
-    17: { code: "yq3v8n5k", word: "SUGAR", start: "..." },
-    18: { code: "p8v3n6s4", word: "SWEET", start: "..." }, 
+    15: { code: "xj2k9b7m", word: "JOLLY", start: "Have a holly jolly Christmas!\nxoxo, Gossip Girl" },
+    16: { code: "2jldpus6", word: "NAILS", start: "You go girl! 💅🏼", intro: "Another clue!\nWhat could be in the box today?! 👀" }, // Nailpolish
+    17: { code: "yq3v8n5k", word: "CANDY", start: "Isn't Christmas just the sweetest time of the year?!" },
+    18: { code: "p8v3n6s4", word: "SPICE", start: "..." }, 
     19: { code: "5hkfkmq7", word: "SOLVE", start: "...", intro: "Riddle me this..." }, // Sudoku
     20: { code: "pm6y9k4x", word: "HEART", start: "..." },
-    21: { code: "h7k2v5n8", word: "FROST", start: "..." },
-    22: { code: "zyv6i1da", word: "MAGIC", start: "..." },
-    23: { code: "r5n8k2v3", word: "MERRY", start: "..." },
-    24: { code: "6e6yanjd", word: "LOVED", start: "...", intro: "I hope you enjoyed your Christmas Wordle!" },
+    21: { code: "h7k2v5n8", word: "SCENT", start: "..." },
+    22: { code: "zyv6i1da", word: "MISTY", start: "..." },
+    23: { code: "r5n8k2v3", word: "LIGHT", start: "..." },
+    24: { code: "6e6yanjd", word: "MERRY", start: "...", intro: "I hope you enjoyed your Christmas Wordle!" },
 };
 
 

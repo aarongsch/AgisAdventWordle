@@ -65,7 +65,7 @@ const DAYS = {
     17: { code: "yq3v8n5k", word: "CANDY", start: "Isn't Christmas just the sweetest time of the year?!" },
     18: { code: "p8v3n6s4", word: "MYRRH", start: "🤔" }, // Hard Word
     19: { code: "5hkfkmq7", word: "SOLVE", start: "And for the lady?\nSomething for the long road, perhaps?", intro: "Riddle me this..." }, // Sudoku
-    20: { code: "pm6y9k4x", word: "HEART", start: "..." },
+    20: { code: "pm6y9k4x", word: "HEART", start: "🫶🏼" },
     21: { code: "h7k2v5n8", word: "SCENT", start: "..." },
     22: { code: "zyv6i1da", word: "MISTY", start: "..." },
     23: { code: "r5n8k2v3", word: "LIGHT", start: "..." },

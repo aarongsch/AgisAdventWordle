@@ -68,7 +68,7 @@ const DAYS = {
     20: { code: "pm6y9k4x", word: "HEART", start: "🫶🏼" },
     21: { code: "h7k2v5n8", word: "SCENT", start: "Don't you love the smell of Christmas?" },
     22: { code: "zyv6i1da", word: "MISTY", start: "..." },
-    23: { code: "r5n8k2v3", word: "LIGHT", start: "..." },
+    23: { code: "r5n8k2v3", word: "FLUFF", start: "Door 23 🥹" },
     24: { code: "6e6yanjd", word: "MERRY", start: "...", intro: "I hope you enjoyed your Christmas Wordle!" },
 };
 
